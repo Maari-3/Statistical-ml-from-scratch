@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+tests/
+data/
+*.pt
+*.pth
+*.ckpt
+.DS_Store
